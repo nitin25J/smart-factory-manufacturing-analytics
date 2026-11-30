@@ -2,7 +2,7 @@
 
 ### A Data-Driven Framework for 6G-Oriented Smart Factories.
 
-An integrated manufacturing analytics platform for monitoring machine health, production performance, energy consumption, network quality of service, and operational efficiency through an interactive data-driven dashboard.
+An integrated manufacturing analytics platform for monitoring machine health, production performance, energy consumption, network quality of service, and operational efficiency through an interactive data-driven dashboard..
  
 
 <p align="center">
